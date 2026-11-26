@@ -259,8 +259,7 @@ _curCat = localize "STR_dui_cat_compass";
     ,{
         params ["_value"];
         if (GVAR(compass_pfHandle) > -1) then {
-            private _index = CBA_common_PFHhandles param [GVAR(compass_pfHandle)];
-            (CBA_common_perFrameHandlerArray select _index) set [1, _value];
+            [GVAR(compass_pfHandle), _value] call CBA_fnc_setPerFrameHandlerDelay;
         };
     }
 ] call CBA_fnc_addSetting;

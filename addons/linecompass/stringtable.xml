@@ -219,6 +219,9 @@
             <Key ID="STR_diwako_dui_linecompass_backdrop_color_desc">
                 <English>Color applied to the backdrop of the full line compass component</English>
             </Key>
+            <Key ID="STR_diwako_dui_linecompass_showsquadmates">
+                <English>Show units in squad</English>
+            </Key>
         </Container>
     </Package>
 </Project>

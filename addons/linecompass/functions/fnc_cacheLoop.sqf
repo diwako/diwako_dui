@@ -30,8 +30,7 @@ if (customWaypointPosition isNotEqualTo GVAR(customWaypointPosition) && GVAR(ena
     GVAR(customWaypointPosition) = customWaypointPosition;
 };
 
-
-private _unitsToRender = units group _player;
+private _unitsToRender = [[], units group _player] select GVAR(showSquadMates);
 if !(isNil "diwako_dui_special_track" && { diwako_dui_special_track isEqualType [] }) then {
     _unitsToRender append diwako_dui_special_track;
 };

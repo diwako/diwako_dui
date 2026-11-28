@@ -47,6 +47,14 @@ class RscTitles {
                         h = QUOTE(PY(5));
 
                         class Controls {
+                            class Backdrop: RscPicture {
+                                idc = BACKDROP_IDC;
+                                text = "#(argb,8,8,3)color(1,1,1,1)";
+                                x = 0;
+                                y = 0;
+                                w = QUOTE(PX(272.5));
+                                h = QUOTE(PY(5));
+                            };
                             class Line1 : RscPicture {
                                 idc = LINE_IDC_START;
                                 text = "#(argb,8,8,3)color(1,1,1,1)";

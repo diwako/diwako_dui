@@ -210,6 +210,15 @@
                 <Chinese>覆蓋線性羅盤功能中使用的單位圖示。必須是一個大小為 2 的陣列。第一項必須是檔案路徑，檔案必須存在！第二項必須是大於 0 的數字大小</Chinese>
                 <Chinesesimp>覆盖线性罗盘功能中使用的单位图标。必须是一个大小为 2 的数组。第一项必须是文件路径，文件必须存在！第二项必须是大于 0 的数字大小</Chinesesimp>
             </Key>
+            <Key ID="STR_diwako_dui_linecompass_bearingoutline">
+                <English>Bearing Outline</English>
+            </Key>
+            <Key ID="STR_diwako_dui_linecompass_backdrop_color">
+                <English>Backdrop Color</English>
+            </Key>
+            <Key ID="STR_diwako_dui_linecompass_backdrop_color_desc">
+                <English>Color applied to the backdrop of the full line compass component</English>
+            </Key>
         </Container>
     </Package>
 </Project>

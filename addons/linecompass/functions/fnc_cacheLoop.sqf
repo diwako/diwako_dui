@@ -70,6 +70,7 @@ if (!isNull _dialog) then {
         private _pos = ctrlPosition _ctrl;
         _pos set [1, _yPos];
         _ctrl ctrlSetPosition _pos;
+        _ctrl ctrlSetShadow GVAR(bearingOutline);
         _ctrl ctrlCommit 0;
     };
 
@@ -83,14 +84,20 @@ if (!isNull _dialog) then {
         private _pos = ctrlPosition _ctrl;
         _pos set [1, _yPos];
         _ctrl ctrlSetPosition _pos;
+        _ctrl ctrlSetShadow GVAR(bearingOutline);
         _ctrl ctrlCommit 0;
     };
 
     private _ctrl = _dialog displayCtrl NEEDLE_IDC;
+    _ctrl ctrlSetShadow GVAR(bearingOutline);
 
     private _pos = ctrlPosition _ctrl;
     _pos set [1, [PY(1.6), PY(3)] select GVAR(SwapOrder)];
     _ctrl ctrlSetPosition _pos;
     _ctrl ctrlCommit 0;
 
+    _ctrl = _dialog displayCtrl BACKDROP_IDC;
+    uiNamespace setVariable ["diw_debug", _ctrl];
+    _ctrl ctrlSetTextColor GVAR(BackdropColor);
+    _ctrl ctrlCommit 0;
 };

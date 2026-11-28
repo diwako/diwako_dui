@@ -148,17 +148,14 @@ private _hPos = PX(2.2);
 private _wPos = PY(0.3);
 
 {
-    if (ctrlShown _x) then {
+    private _lineIndex = _x getVariable QGVAR(lineIndex);
+    private _color = _x getVariable QGVAR(color);
+    private _alpha = (2.5 + ((_lineIndex - floor (_viewDirection / 5)) * 5) - (_viewDirection % 5)) call FUNC(getAlphaFromX);
 
-        private _lineIndex = _x getVariable QGVAR(lineIndex);
-        private _color = _x getVariable QGVAR(color);
-        private _alpha = (2.5 + ((_lineIndex - floor (_viewDirection / 5)) * 5) - (_viewDirection % 5)) call FUNC(getAlphaFromX);
-
-        _x ctrlSetPosition [PX(_lineIndex * 2.5 + 0.15), _yPos, _hPos, _wPos];
-        _x ctrlSetTextColor [_color select 0, _color select 1, _color select 2, (_color select 3) * _alpha];
-        _x ctrlCommit 0;
-    };
-} forEach GVAR(lineMarkerControlPool);
+    _x ctrlSetPosition [PX(_lineIndex * 2.5 + 0.15), _yPos, _hPos, _wPos];
+    _x ctrlSetTextColor [_color select 0, _color select 1, _color select 2, (_color select 3) * _alpha];
+    _x ctrlCommit 0;
+} forEach (GVAR(lineMarkerControlPool) select {ctrlShown _x});
 
 // Icon marker
 private _nextIconMarkerControl = 0;

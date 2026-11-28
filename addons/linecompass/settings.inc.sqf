@@ -42,6 +42,14 @@ private _curCat = localize "STR_dui_cat_general";
 ] call CBA_fnc_addSetting;
 
 [
+    QGVAR(bearingOutline),
+    "LIST",
+    LSTRING(bearingOutline),
+    [_cat, _curCat],
+    [[0, 1, 2], ["STR_dui_namelist_text_shadow_0", "STR_dui_namelist_text_shadow_1", "STR_dui_namelist_text_shadow_2"], 2]
+] call CBA_fnc_addSetting;
+
+[
     QGVAR(IconOutline),
     "LIST",
     "STR_dui_linecompass_icon_outline",
@@ -71,6 +79,14 @@ private _curCat = localize "STR_dui_cat_general";
     ["STR_dui_linecompass_custom_waypoint_color", "STR_dui_linecompass_custom_waypoint_color_desc"],
     [_cat, _curCat],
     [0, 0, 0.87, 1]
+] call CBA_fnc_addSetting;
+
+[
+    QGVAR(BackdropColor),
+    "COLOR",
+    [LSTRING(backdrop_color), LSTRING(backdrop_color_desc)],
+    [_cat, _curCat],
+    [0, 0, 0, 0]
 ] call CBA_fnc_addSetting;
 
 if (isClass(configFile >> "CfgPatches" >> "ace_finger")) then {

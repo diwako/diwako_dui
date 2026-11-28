@@ -99,7 +99,6 @@ if (!isNull _dialog) then {
     _ctrl ctrlCommit 0;
 
     _ctrl = _dialog displayCtrl BACKDROP_IDC;
-    uiNamespace setVariable ["diw_debug", _ctrl];
     _ctrl ctrlSetTextColor GVAR(BackdropColor);
     _ctrl ctrlCommit 0;
 };

@@ -59,6 +59,14 @@ private _curCat = localize "STR_dui_cat_general";
 ] call CBA_fnc_addSetting;
 
 [
+    QGVAR(showSquadMates),
+    "CHECKBOX",
+    LSTRING(showSquadMates),
+    [_cat, _curCat],
+    true
+] call CBA_fnc_addSetting;
+
+[
     QGVAR(IconOutline),
     "LIST",
     "STR_dui_linecompass_icon_outline",

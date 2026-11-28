@@ -4,7 +4,10 @@
 
 private _player = call CBA_fnc_currentUnit;
 
-private _shouldShowCompass = GVAR(Enabled) && { [_player] call EFUNC(main,canHudBeShown) } && { GVAR(CompassAvailableShown) && [_player] call EFUNC(main,getCompass) isNotEqualTo "" || !GVAR(CompassAvailableShown)};
+private _shouldShowCompass = GVAR(Enabled) &&
+    { [_player] call EFUNC(main,canHudBeShown) } &&
+    { GVAR(CompassAvailableShown) && [_player] call EFUNC(main,getCompass) isNotEqualTo "" || !GVAR(CompassAvailableShown) } &&
+    { GVAR(onlyInVehicle) && !(isNull objectParent _player) || !GVAR(onlyInVehicle) };
 
 if (!_shouldShowCompass) exitWith {
     if (GVAR(CompassShown)) then {

@@ -16,6 +16,15 @@ private _curCat = localize "STR_dui_cat_general";
 ] call CBA_fnc_addSetting;
 
 [
+    QGVAR(onlyInVehicle),
+    "CHECKBOX",
+    "STR_dui_show_dir_opt2",
+    [_cat, _curCat],
+    false,
+    0
+] call CBA_fnc_addSetting;
+
+[
     QGVAR(CompassAvailableShown),
     "CHECKBOX",
     "STR_dui_linecompass_compass_required",

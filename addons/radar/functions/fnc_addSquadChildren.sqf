@@ -59,7 +59,7 @@ private _roleActions = [0,1,2,3,4,5] apply {
 private _colorMenu = ["colorMenu", LLSTRING(Colormanagement), "", {}, {true}] call ace_interact_menu_fnc_createAction;
 private _roleMenu = ["roleMenu", LLSTRING(Iconmanagement), "", {}, {true}] call ace_interact_menu_fnc_createAction;
 
-private _actions = _units apply {
+_units apply {
     private _unit = _x;
     private _icon = [QPATHTOF(UI\team_white_ca.paa), (assignedTeam _unit) call _fnc_color];
     private _actionUnit = [hashValue _unit, [_unit, true] call ace_common_fnc_getName, _icon, {}, {true}] call ace_interact_menu_fnc_createAction;
@@ -73,6 +73,4 @@ private _actions = _units apply {
         ],
         _unit
     ]
-};
-
-_actions
+}

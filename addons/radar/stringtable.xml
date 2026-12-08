@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="diwako_dui">
+    <Package name="radar">
+        <Key ID="str_diwako_dui_radar_Iconmanagement">
+            <English>Role Management</English>
+        </Key>
+        <Key ID="str_diwako_dui_radar_Squadmanagement">
+            <English>Squad Management</English>
+        </Key>
+        <Key ID="str_diwako_dui_radar_Colormanagement">
+            <English>Color Management</English>
+        </Key>
+        <Key ID="str_diwako_dui_radar_becomemg">
+            <English>Become Machine Gunner</English>
+        </Key>
+        <Key ID="str_diwako_dui_radar_becomeAT">
+            <English>Become AT Gunner</English>
+        </Key>
+        <Key ID="str_diwako_dui_radar_becomeEngineer">
+            <English>Become Engineer</English>
+        </Key>
+        <Key ID="str_diwako_dui_radar_becomeEOD">
+            <English>Become Explosive Specialist</English>
+        </Key>
+        <Key ID="str_diwako_dui_radar_becomeRifleman">
+            <English>Become Rifleman</English>
+        </Key>
+        <Key ID="str_diwako_dui_radar_ResetIcon">
+            <English>Reset Icon</English>
+        </Key>
+        <Key ID="str_diwako_dui_radar_AssignTeamGreen">
+            <English>Assign Green</English>
+            <Czech>Přiřadit k zeleným</Czech>
+            <French>Assigner à vert</French>
+            <Spanish>Asignar a verde</Spanish>
+            <Italian>Assegna al team verde</Italian>
+            <Polish>Przydziel do zielonych</Polish>
+            <Portuguese>Atribuir Verde</Portuguese>
+            <Russian>Назначить в Зеленую группу</Russian>
+            <German>Grün zuweisen</German>
+            <Korean>초록에 등록</Korean>
+            <Japanese>グリーンに割り当て</Japanese>
+            <Chinese>指派為綠組</Chinese>
+            <Chinesesimp>指派为绿组</Chinesesimp>
+            <Turkish>Yeşile Ata</Turkish>
+            <Hungarian>Hozzávonás a Zöldhöz</Hungarian>
+            <Ukrainian>Призначити в Зелену групу</Ukrainian>
+        </Key>
+        <Key ID="str_diwako_dui_radar_AssignTeamRed">
+            <English>Assign Red</English>
+            <Czech>Přiřadit k červeným</Czech>
+            <French>Assigner à rouge</French>
+            <Spanish>Asignar a rojo</Spanish>
+            <Italian>Assegna al team rosso</Italian>
+            <Polish>Przydziel do czerwonych</Polish>
+            <Portuguese>Atribuir Vermelho</Portuguese>
+            <Russian>Назначить в Красную группу</Russian>
+            <German>Rot zuweisen</German>
+            <Korean>빨강에 등록</Korean>
+            <Japanese>レッドに割り当て</Japanese>
+            <Chinese>指派為紅組</Chinese>
+            <Chinesesimp>指派为红组</Chinesesimp>
+            <Turkish>Kırmızıya Ata</Turkish>
+            <Hungarian>Hozzávonás a Piroshoz</Hungarian>
+            <Ukrainian>Призначити в Червону групу</Ukrainian>
+        </Key>
+        <Key ID="str_diwako_dui_radar_AssignTeamYellow">
+            <English>Assign Yellow</English>
+            <Czech>Přiřadit ke žlutým</Czech>
+            <French>Assigner à jaune</French>
+            <Spanish>Asignar a amarillo</Spanish>
+            <Italian>Assegna al team giallo</Italian>
+            <Polish>Przydziel do żółtych</Polish>
+            <Portuguese>Atribuir Amarelo</Portuguese>
+            <Russian>Назначить в Желтую группу</Russian>
+            <German>Gelb zuweisen</German>
+            <Korean>노랑에 등록</Korean>
+            <Japanese>イエローに割り当て</Japanese>
+            <Chinese>指派為黃組</Chinese>
+            <Chinesesimp>指派为黄组</Chinesesimp>
+            <Turkish>Sarıya Ata</Turkish>
+            <Hungarian>Hozzávonás a Sárgához</Hungarian>
+            <Ukrainian>Призначити в Жовту групу</Ukrainian>
+        </Key>
+        <Key ID="str_diwako_dui_radar_AssignTeamBlue">
+            <English>Assign Blue</English>
+            <Czech>Přiřadit k modrým</Czech>
+            <French>Assigner à bleu</French>
+            <Spanish>Asignar a azul</Spanish>
+            <Italian>Assegna al team blu</Italian>
+            <Polish>Przydziel do niebieskich</Polish>
+            <Portuguese>Atribuir Azul</Portuguese>
+            <Russian>Назначить в Синюю группу</Russian>
+            <German>Blau zuweisen</German>
+            <Korean>파랑에 등록</Korean>
+            <Japanese>ブルーに割り当て</Japanese>
+            <Chinese>指派為藍組</Chinese>
+            <Chinesesimp>指派为蓝组</Chinesesimp>
+            <Turkish>Maviye Ata</Turkish>
+            <Hungarian>Hozzávonás a Kékhez</Hungarian>
+            <Ukrainian>Призначити в Синю групу</Ukrainian>
+        </Key>
+    </Package>
+</Project>

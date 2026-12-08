@@ -1,3 +1,4 @@
+PREP(addSquadChildren);
 PREP(cacheLoop);
 PREP(compass);
 PREP(compassPFH);
@@ -6,4 +7,5 @@ PREP(getIcon);
 PREP(incomingFinger);
 PREP(rangeButton);
 PREP(setCustomCode);
+PREP(setOverrideIcon);
 PREP(sortNameList);

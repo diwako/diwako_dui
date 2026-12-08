@@ -34,6 +34,7 @@
 #define DUI_ENGINEER              "a3\ui_f\data\map\vehicleicons\iconManEngineer_ca.paa"
 #define DUI_EXPLOSIVE_SPECIALIST  "a3\ui_f\data\map\vehicleicons\iconManExplosive_ca.paa"
 #define DUI_RIFLEMAN              "a3\ui_f\data\map\vehicleicons\iconMan_ca.paa"
+#define DUI_OFFICER               "a3\ui_f\data\map\vehicleicons\iconManOfficer_ca.paa"
 #define DUI_VEHICLE_CARGO         "a3\ui_f\data\igui\cfg\commandbar\imagecargo_ca.paa"
 #define DUI_VEHICLE_DRIVER        "a3\ui_f\data\igui\cfg\commandbar\imagedriver_ca.paa"
 #define DUI_FIRE_FROM_VEHICLE     "a3\ui_f\data\igui\cfg\simpletasks\types\rifle_ca.paa"

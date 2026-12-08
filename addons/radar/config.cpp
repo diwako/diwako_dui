@@ -17,4 +17,5 @@ class CfgPatches {
 #include "CfgCompassStyles.hpp"
 #include "CfgPointerStyles.hpp"
 #include "Cfg3DEN.hpp"
+#include "CfgVehicles.hpp"
 #include "gui.hpp"

@@ -60,6 +60,10 @@ if ((leader _unit) isEqualTo _unit) exitWith {
     _namespace getVariable ["sql", DUI_SQL];
 };
 
+if (_unit getVariable [QGVAR(set_icon), ""] isNotEqualTo "") exitWith {
+    _unit getVariable [QGVAR(override_icon), DUI_RIFLEMAN];
+};
+
 // AR - if it has priority over Engineer, Medic and EOD
 if (GVAR(icon_priority_setting) isEqualTo 0 && {getText(configFile >> "CfgWeapons" >> (primaryWeapon (_unit)) >> "UIPicture") == "\a3\weapons_f\data\ui\icon_mg_ca.paa"}) exitWith {
     _namespace getVariable ["auto_rifleman", DUI_AUTO_RIFLEMAN];

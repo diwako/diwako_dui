@@ -38,7 +38,6 @@ private _colorActions = ["RED", "GREEN", "BLUE", "YELLOW", "MAIN"] apply {
     [_x, localize format ["STR_ACE_Interaction_AssignTeam%1", _x], _icon,
         {[_target, _this#2] call ace_interaction_fnc_joinTeam}, {assignedTeam _target != _this#2}, {}, _x] call ace_interact_menu_fnc_createAction
 };
-private _namespace = missionNamespace getVariable format[QEGVAR(main,icon_%1), diwako_dui_icon_style];
 private _roleActions = [0,1,2,3,4,5] apply {
     private _icon = switch _x do {
         case 0: {""};
@@ -51,7 +50,8 @@ private _roleActions = [0,1,2,3,4,5] apply {
     [format ["dui_radar_squadManagement_%1", _x],
         localize format ["STR_diwako_dui_radar_%1", ["ResetIcon","BecomeRifleman","BecomeMG","BecomeAT","BecomeEngineer","BecomeEOD"] # _x],
     _icon, {
-        [_target, _this#2] call FUNC(setOverrideIcon);
+        diag_log format ["Setting override icon FOR %1 to %2", _target, _this#2];
+        [_target, _this#2] call diwako_dui_fnc_setOverrideIcon;
     }, {true}, {}, _x] call ace_interact_menu_fnc_createAction
 };
 

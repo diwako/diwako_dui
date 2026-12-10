@@ -45,7 +45,6 @@ class diwako_dui_icon_style
         engineer = QPATHTO_T(UI\icon_styles\terry\iconManEngineer_ca.paa);
         explosive_specialist = QPATHTO_T(UI\icon_styles\terry\iconManExplosive_ca.paa);
         rifleman = QPATHTO_T(UI\icon_styles\terry\iconMan_ca.paa);
-
         buddy_compass = QPATHTO_T(UI\icon_styles\terry\buddy_compass.paa);
     };
 

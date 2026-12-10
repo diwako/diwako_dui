@@ -60,8 +60,8 @@ if ((leader _unit) isEqualTo _unit) exitWith {
     _namespace getVariable ["sql", DUI_SQL];
 };
 
-if (_unit getVariable [QGVAR(set_icon), ""] isNotEqualTo "") exitWith {
-    _unit getVariable [QGVAR(override_icon), DUI_RIFLEMAN];
+if (_unit getVariable [QEGVAR(roles,override_icon), ""] isNotEqualTo "") exitWith {
+    _unit getVariable [QEGVAR(roles,override_icon), DUI_RIFLEMAN];
 };
 
 // AR - if it has priority over Engineer, Medic and EOD

@@ -57,15 +57,6 @@ class CfgVehicles {
                         showDisabled = 1;
                     };
                 };
-                class ACE_remoteTeamManagement {
-                    condition = "false";
-                };
-                class DUI_remoteTeamManagement {
-                    displayName = CSTRING(SquadManagement);
-                    condition = QUOTE((ace_interaction_remoteTeamManagement) && {_player == leader _player});
-                    exceptions[] = {"isNotSwimming", "isNotInside", "isNotSitting", "isNotOnLadder", "isNotRefueling"};
-                    insertChildren = QUOTE(call FUNC(addSquadChildren));
-                };
             };
         };
     };

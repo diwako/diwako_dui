@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="diwako_dui">
+    <Package name="roles">
+        <Key ID="str_diwako_dui_roles_Iconmanagement">
+            <English>Role Management</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_Colormanagement">
+            <English>Color Management</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_becomemg">
+            <English>Become Machine Gunner</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_becomeAT">
+            <English>Become AT Gunner</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_becomeEngineer">
+            <English>Become Engineer</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_becomeEOD">
+            <English>Become Explosive Specialist</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_becomeRifleman">
+            <English>Become Rifleman</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_becomeGrenadier">
+            <English>Become Grenadier</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_becomeMarksman">
+            <English>Become Marksman</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_BecomeFTL">
+            <English>Become FTL</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_ResetIcon">
+            <English>Reset Icon</English>
+        </Key>
+        <Key ID="str_diwako_dui_roles_Iconlocked">
+            <English>Icon locked by Squad Leader</English>
+        </Key>
+    </Package>
+</Project>

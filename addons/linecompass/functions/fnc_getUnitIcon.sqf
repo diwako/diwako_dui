@@ -14,7 +14,7 @@ if (leader _unit == _unit) then {
     _size = 1.3;
 };
 
-if (_unit getUnitTrait "medic" || _unit getVariable ["ace_medical_medicClass", 0] != 0) then {
+if ((_unit getUnitTrait "medic" || _unit getVariable ["ace_medical_medicClass", 0] isNotEqualTo 0) && (_unit getVariable [QEGVAR(radar,set_icon), ""] isEqualTo "")) then {
     _icon = "a3\ui_f\data\map\vehicleicons\pictureheal_ca.paa";
     _size = 2;
 };

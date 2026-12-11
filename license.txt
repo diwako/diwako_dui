@@ -5,3 +5,10 @@ This work (diwako_dui or the like) uses the license Arma Public License Share Al
 https://www.bohemia.net/community/licenses/arma-public-license-share-alike
 
 For your Steam accounts safety, do not reupload it to the workshop as it violates Steam Subscriber Agreement section 6.
+
+Some folders of this project may contain a separate LICENSE file. Should
+that be the case, everything in that folder and all subfolders is subject
+to that license instead.
+
+ - GNU General Public License V2
+   - \addons\roles

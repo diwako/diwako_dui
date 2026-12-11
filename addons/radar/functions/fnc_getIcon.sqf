@@ -50,14 +50,18 @@ if (_player == (_unit getVariable [QEGVAR(buddy,buddy), objNull])) exitWith {
     _namespace getVariable ["buddy_compass", DUI_BUDDY_COMPASS];
 };
 
-// Set unit type
-if (_unit getVariable ["dui_unitType", ""] isNotEqualTo "") exitWith {
-    _namespace getVariable [_unit getVariable "dui_unitType", DUI_RIFLEMAN];
-};
-
 // Leader
 if ((leader _unit) isEqualTo _unit) exitWith {
     _namespace getVariable ["sql", DUI_SQL];
+};
+
+if (_unit getVariable [QEGVAR(roles,override_icon), ""] isNotEqualTo "") exitWith {
+    _namespace getVariable [_unit getVariable QEGVAR(roles,override_icon), ""];
+};
+
+// Set unit type
+if (_unit getVariable ["dui_unitType", ""] isNotEqualTo "") exitWith {
+    _namespace getVariable [_unit getVariable "dui_unitType", DUI_RIFLEMAN];
 };
 
 // AR - if it has priority over Engineer, Medic and EOD

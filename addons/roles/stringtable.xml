@@ -28,17 +28,8 @@
         <Key ID="str_diwako_dui_roles_becomeMarksman">
             <English>Become Marksman</English>
         </Key>
-        <Key ID="str_diwako_dui_roles_BecomeAFTL">
-            <English>Become Alpha FTL</English>
-        </Key>
-        <Key ID="str_diwako_dui_roles_BecomeBFTL">
-            <English>Become Bravo FTL</English>
-        </Key>
-        <Key ID="str_diwako_dui_roles_BecomeCFTL">
-            <English>Become Charlie FTL</English>
-        </Key>
-        <Key ID="str_diwako_dui_roles_BecomeDFTL">
-            <English>Become Delta FTL</English>
+        <Key ID="str_diwako_dui_roles_BecomeFTL">
+            <English>Become FTL</English>
         </Key>
         <Key ID="str_diwako_dui_roles_ResetIcon">
             <English>Reset Icon</English>

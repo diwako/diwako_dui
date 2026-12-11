@@ -20,10 +20,7 @@ class diwako_dui_icon_style
         vehicle_commander = "a3\ui_f\data\igui\cfg\commandbar\imagecommander_ca.paa";
         grenadier = QPATHTO_T(UI\icon_styles\standard\iconGrenadier_ca.paa);
         marksman = QPATHTO_T(UI\icon_styles\standard\iconMarksman_ca.paa);
-        AlphaFTL = QPATHTO_T(UI\icon_styles\standard\iconAFTL_ca.paa);
-        BravoFTL  = QPATHTO_T(UI\icon_styles\standard\iconBFTL_ca.paa);
-        CharlieFTL = QPATHTO_T(UI\icon_styles\standard\iconCFTL_ca.paa);
-        DeltaFTL = QPATHTO_T(UI\icon_styles\standard\iconDFTL_ca.paa);
+        ftl = QPATHTO_T(UI\icon_styles\standard\iconFTL_ca.paa);
         rank_private = "a3\ui_f\data\GUI\Cfg\Ranks\private_gs.paa";
         rank_corporal = "a3\ui_f\data\GUI\Cfg\Ranks\corporal_gs.paa";
         rank_sergeant = "a3\ui_f\data\GUI\Cfg\Ranks\sergeant_gs.paa";

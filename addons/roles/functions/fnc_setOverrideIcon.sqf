@@ -15,36 +15,27 @@ switch (_icon) do {
         _unit setVariable [QGVAR(override_icon), "", true];
     };
     case 1: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["rifleman", DUI_RIFLEMAN], true];
+        _unit setVariable [QGVAR(override_icon), "rifleman", true];
     };
     case 2: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["auto_rifleman", DUI_AUTO_RIFLEMAN], true];
+        _unit setVariable [QGVAR(override_icon), "auto_rifleman", true];
     };
     case 3: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["at_gunner", DUI_AT_GUNNER], true];
+        _unit setVariable [QGVAR(override_icon), "at_gunner", true];
     };
     case 4: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["engineer", DUI_ENGINEER], true];
+        _unit setVariable [QGVAR(override_icon), "engineer", true];
     };
     case 5: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["explosive_specialist", DUI_EXPLOSIVE_SPECIALIST], true];
+        _unit setVariable [QGVAR(override_icon), "explosive_specialist", true];
     };
     case 6: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["grenadier", DUI_GRENADIER], true];
+        _unit setVariable [QGVAR(override_icon), "grenadier", true];
     };
     case 7: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["marksman", DUI_MARKSMAN], true];
+        _unit setVariable [QGVAR(override_icon), "marksman", true];
     };
     case 8: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["AlphaFTL", DUI_AFTL], true];
-    };
-    case 9: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["BravoFTL", DUI_BFTL], true];
-    };
-    case 10: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["CharlieFTL", DUI_CFTL], true];
-    };
-    case 11: {
-        _unit setVariable [QGVAR(override_icon), _namespace getVariable ["DeltaFTL", DUI_DFTL], true];
+        _unit setVariable [QGVAR(override_icon), "ftl", true];
     };
 };

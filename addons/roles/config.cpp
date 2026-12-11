@@ -5,8 +5,9 @@ class CfgPatches {
         units[] = {};
         weapons[] = {};
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {"diwako_dui_main", "diwako_dui_radar"};
-        author = "diwako";
+        requiredAddons[] = {"diwako_dui_main", "ace_interaction"};
+        author = "cplhardcore";
+        skipWhenMissingDependencies = 1;
         license = "https://www.bohemia.net/community/licenses/arma-public-license-share-alike";
         VERSION_CONFIG;
     };

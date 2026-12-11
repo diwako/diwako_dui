@@ -1,4 +1,4 @@
-//diwako_dui_radar eventhandlers
+//diwako_dui_roles eventhandlers
 class Extended_PreStart_EventHandlers {
     class ADDON {
         init = QUOTE(call COMPILE_SCRIPT(XEH_preStart));

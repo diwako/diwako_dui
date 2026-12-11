@@ -50,4 +50,10 @@
 #define DUI_BUDDY                 "a3\ui_f_curator\Data\Displays\RscDisplayCurator\modeUnits_ca.paa"
 #define DUI_BUDDY_COMPASS         "z\diwako_dui\addons\main\UI\icon_styles\standard\buddy_compass"
 
+#define DUI_GRENADIER             "z\diwako_dui\addons\main\UI\icon_styles\standard\iconGrenadier_ca.paa"
+#define DUI_MARKSMAN              "z\diwako_dui\addons\main\UI\icon_styles\standard\iconMarksman_ca.paa"
+#define DUI_AFTL                  "z\diwako_dui\addons\main\UI\icon_styles\standard\iconAFTL_ca.paa"
+#define DUI_BFTL                  "z\diwako_dui\addons\main\UI\icon_styles\standard\iconBFTL_ca.paa"
+#define DUI_CFTL                  "z\diwako_dui\addons\main\UI\icon_styles\standard\iconCFTL_ca.paa"
+#define DUI_DFTL                  "z\diwako_dui\addons\main\UI\icon_styles\standard\iconDFTL_ca.paa"
 #include "\z\diwako_dui\addons\main\script_macros.hpp"

@@ -35,10 +35,10 @@ private _dropAction = ["drop", localize "str_a3_endgame_notifications_title_drop
 
 private _colorActions = ["RED", "GREEN", "BLUE", "YELLOW", "MAIN"] apply {
     private _icon = ["\z\ace\addons\interaction\UI\team\team_white_ca.paa", _x call _fnc_color];
-    [_x, localize format ["STR_ACE_Interaction_AssignTeam%1", _x], _icon,
+    [_x, localize format ["str_assign_%1", _x], _icon,
         {[_target, _this#2] call ace_interaction_fnc_joinTeam}, {assignedTeam _target != _this#2}, {}, _x] call ace_interact_menu_fnc_createAction
 };
-private _roleActions = [0,1,2,3,4,5] apply {
+private _roleActions = [0,1,2,3,4,5,6,7,8,9,10,11] apply {
     private _icon = switch _x do {
         case 0: {""};
         case 1: {_namespace getVariable ["rifleman", DUI_RIFLEMAN]};
@@ -46,12 +46,17 @@ private _roleActions = [0,1,2,3,4,5] apply {
         case 3: {_namespace getVariable ["at_gunner", DUI_AT_GUNNER]};
         case 4: {_namespace getVariable ["engineer", DUI_ENGINEER]};
         case 5: {_namespace getVariable ["explosive_specialist", DUI_EXPLOSIVE_SPECIALIST]};
+        case 6: {_namespace getVariable ["grenadier", DUI_GRENADIER]};
+        case 7: {_namespace getVariable ["marksman", DUI_MARKSMAN]};
+        case 8: {_namespace getVariable ["AlphaFTL", DUI_AFTL]};
+        case 9: {_namespace getVariable ["BravoFTL", DUI_BFTL]};
+        case 10: {_namespace getVariable ["CharlieFTL", DUI_CFTL]};
+        case 11: {_namespace getVariable ["DeltaFTL", DUI_DFTL]};
     };
-    [format ["dui_radar_squadManagement_%1", _x],
-        localize format ["STR_diwako_dui_radar_%1", ["ResetIcon","BecomeRifleman","BecomeMG","BecomeAT","BecomeEngineer","BecomeEOD"] # _x],
+    [format ["dui_roles_squadManagement_%1", _x],
+        localize format ["STR_diwako_dui_roles_%1", ["ResetIcon","BecomeRifleman","BecomeMG","BecomeAT","BecomeEngineer","BecomeEOD","BecomeGrenadier","BecomeMarksman","BecomeAFTL","BecomeBFTL","BecomeCFTL","BecomeDFTL"] # _x],
     _icon, {
-        diag_log format ["Setting override icon FOR %1 to %2", _target, _this#2];
-        [_target, _this#2] call diwako_dui_fnc_setOverrideIcon;
+        [_target, _this#2] call FUNC(setOverrideIcon);
     }, {true}, {}, _x] call ace_interact_menu_fnc_createAction
 };
 

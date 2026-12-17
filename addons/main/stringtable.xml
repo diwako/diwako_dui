@@ -2447,5 +2447,14 @@
             <Chinese>覆蓋單位在羅盤上的圖示，優先於單位類型設定。圖示檔案必須存在，否則將被忽略</Chinese>
             <Chinesesimp>覆盖单位在罗盘上的图标，优先于单位类型设置。图标文件必须存在，否则将被忽略</Chinesesimp>
         </Key>
+        <Key ID="STR_diwako_dui_main_grenadier">
+            <English>Grenadier</English>
+        </Key>
+        <Key ID="STR_diwako_dui_main_marksman">
+            <English>Marksman</English>
+        </Key>
+        <Key ID="STR_diwako_dui_main_ftl">
+            <English>Fire Team Leader</English>
+        </Key>
     </Package>
 </Project>

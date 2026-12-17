@@ -38,31 +38,40 @@ private _colorActions = ["RED", "GREEN", "BLUE", "YELLOW", "MAIN"] apply {
     [_x, localize format ["str_assign_%1", _x], _icon,
         {[_target, _this#2] call ace_interaction_fnc_joinTeam}, {assignedTeam _target != _this#2}, {}, _x] call ace_interact_menu_fnc_createAction
 };
-private _roleActions = [0,1,2,3,4,5,6,7,8] apply {
-    private _icon = switch _x do {
-        case 0: {""};
-        case 1: {_namespace getVariable ["rifleman", DUI_RIFLEMAN]};
-        case 2: {_namespace getVariable ["auto_rifleman", DUI_AUTO_RIFLEMAN]};
-        case 3: {_namespace getVariable ["at_gunner", DUI_AT_GUNNER]};
-        case 4: {_namespace getVariable ["engineer", DUI_ENGINEER]};
-        case 5: {_namespace getVariable ["explosive_specialist", DUI_EXPLOSIVE_SPECIALIST]};
-        case 6: {_namespace getVariable ["grenadier", DUI_GRENADIER]};
-        case 7: {_namespace getVariable ["marksman", DUI_MARKSMAN]};
-        case 8: {_namespace getVariable ["FTL", DUI_FTL]};
-    };
-    [format ["dui_roles_squadManagement_%1", _x],
-        localize format ["STR_diwako_dui_roles_%1", ["ResetIcon","BecomeRifleman","BecomeMG","BecomeAT","BecomeEngineer","BecomeEOD","BecomeGrenadier","BecomeMarksman","BecomeFTL"] # _x],
-    _icon, {
-        [_target, _this#2] call FUNC(setOverrideIcon);
-    }, {true}, {}, _x] call ace_interact_menu_fnc_createAction
+
+
+private _config = configFile >> "Cfg3DEN" >> "Object">> "AttributeCategories" >> "dui_attributes" >> "Attributes" >> "unitType" >> "Values";
+private _roleActions = configProperties [_config,"isClass _x && {getNumber (_x >> 'isSettable') == 1}", true] apply {
+    private _roleConfig = _x;
+
+    private _role = getText (_roleConfig >> "value");
+    private _icon = _namespace getVariable [_role, DUI_RIFLEMAN];
+
+    [
+        format ["dui_roles_squadManagement_%1", _role],
+        localize format ["str_diwako_dui_roles_action_%1", _role],
+        _icon,
+        {
+            [_target, _this#2] call FUNC(setOverrideIcon);
+        },
+        {true},
+        {},
+        _role
+    ] call ace_interact_menu_fnc_createAction
 };
 
+private _resetAction = ["dui_roles_squadManagement_resetIcon",
+        localize "STR_diwako_dui_roles_ResetIcon",
+    "", {
+        [_target, ""] call FUNC(setOverrideIcon);
+    }, {true}, {}, ""] call ace_interact_menu_fnc_createAction;
+_roleActions pushBack _resetAction;
 private _colorMenu = ["colorMenu", LLSTRING(Colormanagement), "", {}, {true}] call ace_interact_menu_fnc_createAction;
 private _roleMenu = ["roleMenu", LLSTRING(Iconmanagement), "", {}, {true}] call ace_interact_menu_fnc_createAction;
 
 _units apply {
     private _unit = _x;
-    private _icon = ["\z\ace\addons\interaction\UI\team\team_white_ca.paa", (assignedTeam _unit) call _fnc_color];
+    private _icon = [(_unit getVariable [QEGVAR(radar,compass_icon), DUI_RIFLEMAN]), (assignedTeam _unit) call _fnc_color];
     private _actionUnit = [hashValue _unit, [_unit, true] call ace_common_fnc_getName, _icon, {}, {true}] call ace_interact_menu_fnc_createAction;
 
     [

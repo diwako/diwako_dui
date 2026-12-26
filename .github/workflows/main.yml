@@ -14,8 +14,10 @@ jobs:
         uses: actions/checkout@master
       - name: Setup HEMTT
         uses: arma-actions/hemtt@v1
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Run HEMTT check
-        run: hemtt check --pedantic
+        run: hemtt check -p -e
       - name: Validate Config
         run: python3 tools/config_style_checker.py
       - name: Check for BOM

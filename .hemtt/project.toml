@@ -39,6 +39,10 @@ options.only-lang = true
 
 [lints.sqf.var_all_caps]
 enabled = true
-options.ignore = [
-    "ACRE_IS_SPECTATOR"
-]
+options.ignore = ["ACRE_IS_SPECTATOR"]
+
+[lints.sqf.cognitive_complexity]
+enabled = false
+
+[lints.sqf.remote_exec_code]
+enabled = false

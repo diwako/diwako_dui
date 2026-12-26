@@ -39,7 +39,7 @@ private _fadeValue = (linearConversion [0, (_maxDistance * _rangeModifier), _dis
 if (GVAR(enableOcclusion)) then {
     _fadeValue = _fadeValue - ([objNull, "FIRE"] checkVisibility [
         _player modelToWorldVisualWorld (_player selectionPosition "pilot"),
-        _vehicle modelToWorldVisual [0,0,1.4]
+        _vehicle modelToWorldVisualWorld [0,0,1.4]
     ]);
 };
 

@@ -1,3 +1,7 @@
+/**
+Public: Yes
+**/
+
 params [["_code", {}, [{}]]];
 
 if (_code isEqualTo {}) then {

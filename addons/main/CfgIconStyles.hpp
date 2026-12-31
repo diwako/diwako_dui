@@ -18,7 +18,9 @@ class diwako_dui_icon_style
         fire_from_vehicle = "a3\ui_f\data\igui\cfg\simpletasks\types\rifle_ca.paa";
         vehicle_gunner = "a3\ui_f\data\igui\cfg\commandbar\imagegunner_ca.paa";
         vehicle_commander = "a3\ui_f\data\igui\cfg\commandbar\imagecommander_ca.paa";
-
+        grenadier = QPATHTO_T(UI\icon_styles\standard\iconGrenadier_ca.paa);
+        marksman = QPATHTO_T(UI\icon_styles\standard\iconMarksman_ca.paa);
+        ftl = QPATHTO_T(UI\icon_styles\standard\iconFTL_ca.paa);
         rank_private = "a3\ui_f\data\GUI\Cfg\Ranks\private_gs.paa";
         rank_corporal = "a3\ui_f\data\GUI\Cfg\Ranks\corporal_gs.paa";
         rank_sergeant = "a3\ui_f\data\GUI\Cfg\Ranks\sergeant_gs.paa";
@@ -45,7 +47,6 @@ class diwako_dui_icon_style
         engineer = QPATHTO_T(UI\icon_styles\terry\iconManEngineer_ca.paa);
         explosive_specialist = QPATHTO_T(UI\icon_styles\terry\iconManExplosive_ca.paa);
         rifleman = QPATHTO_T(UI\icon_styles\terry\iconMan_ca.paa);
-
         buddy_compass = QPATHTO_T(UI\icon_styles\terry\buddy_compass.paa);
     };
 
@@ -71,7 +72,9 @@ class diwako_dui_icon_style
         at_gunner = QPATHTO_T(UI\icon_styles\clones\icon_at.paa);
         engineer = QPATHTO_T(UI\icon_styles\clones\icon_engineer.paa);
         explosive_specialist = QPATHTO_T(UI\icon_styles\clones\icon_grenadier.paa);
+        grenadier = QPATHTO_T(UI\icon_styles\clones\icon_grenadier.paa);
         rifleman = QPATHTO_T(UI\icon_styles\clones\icon_rifleman.paa);
+        marksman = QPATHTO_T(UI\icon_styles\clones\icon_marksman.paa);
     };
 
     class everlight:standard

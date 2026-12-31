@@ -1,0 +1,2 @@
+PREP(addSquadChildren);
+PREP(setOverrideIcon);

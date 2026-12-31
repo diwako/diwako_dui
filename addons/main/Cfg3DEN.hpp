@@ -28,25 +28,45 @@ class Cfg3DEN {
                                 name = "$STR_b_medic_f0";
                                 value = "medic";
                             };
+                            class ftl {
+                                name = "$str_b_soldier_tl_f0";
+                                value = "ftl";
+                                isSettable = 1;
+                            };
                             class Auto_Rifleman {
                                 name = "$STR_b_soldier_ar_f0";
                                 value = "auto_rifleman";
+                                isSettable = 1;
                             };
                             class AT_gunner {
                                 name = "$STR_b_soldier_lat_f0";
                                 value = "at_gunner";
+                                isSettable = 1;
+                            };
+                            class Grenadier {
+                                name = "$STR_b_soldier_gl_f0";
+                                value = "grenadier";
+                                isSettable = 1;
+                            };
+                            class Marksman {
+                                name = "$str_b_soldier_m_f0";
+                                value = "marksman";
+                                isSettable = 1;
                             };
                             class Engineer {
                                 name = "$STR_b_soldier_repair_f0";
                                 value = "engineer";
+                                isSettable = 1;
                             };
                             class Explosive_Specialist {
                                 name = "$STR_b_soldier_exp_f0";
                                 value = "explosive_specialist";
+                                isSettable = 1;
                             };
                             class Rifleman {
                                 name = "$STR_dn_rifleman";
                                 value = "rifleman";
+                                isSettable = 1;
                             };
                             class Officer {
                                 name = "$STR_b_officer_f0";

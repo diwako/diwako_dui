@@ -8,10 +8,8 @@ class CfgPatches {
         requiredAddons[] = {"diwako_dui_main", "ace_interaction"};
         author = "cplhardcore";
         skipWhenMissingDependencies = 1;
-        license = "https://www.bohemia.net/community/licenses/arma-public-license-share-alike";
         VERSION_CONFIG;
     };
 };
 #include "CfgEventHandlers.hpp"
 #include "CfgVehicles.hpp"
-#include "CfgFunctions.hpp"

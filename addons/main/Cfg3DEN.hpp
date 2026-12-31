@@ -29,7 +29,7 @@ class Cfg3DEN {
                                 value = "medic";
                             };
                             class ftl {
-                                name = "$STR_diwako_dui_main_ftl";
+                                name = "$str_b_soldier_tl_f0";
                                 value = "ftl";
                                 isSettable = 1;
                             };
@@ -44,12 +44,12 @@ class Cfg3DEN {
                                 isSettable = 1;
                             };
                             class Grenadier {
-                                name = "$STR_diwako_dui_main_grenadier";
+                                name = "$STR_b_soldier_gl_f0";
                                 value = "grenadier";
                                 isSettable = 1;
                             };
                             class Marksman {
-                                name = "$STR_diwako_dui_main_marksman";
+                                name = "$str_b_soldier_m_f0";
                                 value = "marksman";
                                 isSettable = 1;
                             };
